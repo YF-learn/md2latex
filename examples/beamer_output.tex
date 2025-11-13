@@ -1,0 +1,95 @@
+\documentclass{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+\usetheme{Madrid}
+
+\begin{document}
+
+\begin{frame}
+\title{Presentation}
+\author{Author}
+\date{\today}
+\titlepage
+\end{frame}
+
+\\section*{LaTeX 幻灯片示例（Beamer 模式）}
+
+本示例展示如何从 Markdown 自动生成 \\textbf{Beamer 幻灯片}。
+
+
+---
+
+
+\\subsection*{幻灯片 1：项目概述}
+
+\\begin{itemize}
+
+  \\item 项目名称：\\textbf{md2latex}
+
+  \\item 功能：Markdown → LaTeX 转换
+
+  \\item 支持格式：\\emph{article} 与 \\emph{beamer}
+
+\\end{itemize}
+
+---
+
+
+\\subsection*{幻灯片 2：数学公式}
+
+\\subsubsection*{行内公式}
+
+爱因斯坦质能方程：$E = mc^2$
+
+
+\\subsubsection*{多行公式}
+
+\\begin{align}
+
+F = ma \\
+E = hf
+
+\\end{align}
+
+---
+
+
+\\subsection*{幻灯片 3：代码块}
+
+\\begin{verbatim}
+
+for i in range(3):
+    print("Slide", i)
+
+\\end{verbatim}
+
+---
+
+
+\\subsection*{幻灯片 4：定理环境}
+
+\\begin{theorem}[算术基本定理]
+
+每个大于 1 的整数要么是素数，要么可以唯一分解为素数的乘积。
+
+\\end{theorem}
+
+---
+
+
+\\subsection*{幻灯片 5：结语}
+
+\\begin{itemize}
+
+  \\item 轻量级实现，无需第三方库
+
+  \\item 保持 Markdown 文档结构与层次
+
+  \\item 支持 LaTeX 高级环境
+
+  \\item 输出可直接编译的 \\texttt{.tex} 文件
+
+\\end{itemize}
+
+\end{document}
